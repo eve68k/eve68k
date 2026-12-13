@@ -3,7 +3,8 @@ Hi there👋
 A strange programmer
 
 ## My private projects
-[![vpc](https://github-readme-stats.vercel.app/api/pin/?username=eve68k&repo=vpc&show_owner=true)](https://github.com/eve68k/vpc) \
+[![vpc](https://github-readme-stats.vercel.app/api/pin/?username=eve68k&repo=vpc&show_owner=true)](https://github.com/eve68k/vpc)
+[![card-manager](https://github-readme-stats.vercel.app/api/pin/?username=eve68k&repo=card-manager&show_owner=true)](https://github.com/eve68k/card-manager) \
 ...and more!😉
 
 ## Connect with me🌱
